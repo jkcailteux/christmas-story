@@ -1,0 +1,82 @@
+{
+  "driver": {
+    "file": "driver.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "3f0917102b7a"
+  },
+  "elfric": {
+    "file": "elfric.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "aeafc8571f83"
+  },
+  "grandma": {
+    "file": "grandma.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "40d8c60923c7"
+  },
+  "lily": {
+    "file": "lily.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "5e6812c06cc0"
+  },
+  "lineup": {
+    "file": "lineup.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "dadaf4087bd9"
+  },
+  "loc-home": {
+    "file": "loc-home.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "ade4744b46da"
+  },
+  "loc-lobby": {
+    "file": "loc-lobby.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "40b704ff7cf0"
+  },
+  "loc-lodge": {
+    "file": "loc-lodge.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "3b61639cb2e6"
+  },
+  "loc-sauna": {
+    "file": "loc-sauna.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "f5103e0960ad"
+  },
+  "loc-village": {
+    "file": "loc-village.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "b957d0c6cf0f"
+  },
+  "loc-workshop": {
+    "file": "loc-workshop.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "ed81838b7228"
+  },
+  "mom": {
+    "file": "mom.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "7ad79ee2a8a9"
+  },
+  "reindeer": {
+    "file": "reindeer.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "3996c83ee00e"
+  },
+  "santa": {
+    "file": "santa.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "fe8f49e2da74"
+  },
+  "tommy": {
+    "file": "tommy.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "e664eba57dd4"
+  },
+  "uncle": {
+    "file": "uncle.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "753cad72fd12"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "sheets": [
+    {
+      "id": "tommy",
+      "character": "Tommy"
+    },
+    {
+      "id": "lily",
+      "character": "Lily"
+    },
+    {
+      "id": "mom",
+      "character": "Mom"
+    },
+    {
+      "id": "grandma",
+      "character": "Grandma"
+    },
+    {
+      "id": "uncle",
+      "character": "Uncle"
+    },
+    {
+      "id": "driver",
+      "character": "Driver"
+    },
+    {
+      "id": "elfric",
+      "character": "Elfric"
+    },
+    {
+      "id": "santa",
+      "character": "Santa",
+      "prompt": "Show the same character four times in a row, full body, standing: front view, three-quarter view, side view, back view. He is bareheaded in all four: thick white hair, no hat; a soft crimson hood lies down on his back. Below them, three head close-ups with different expressions (tired, warm laugh, gentle and serious). Plain warm off-white paper background, soft even light, clean consistent design."
+    },
+    {
+      "id": "reindeer",
+      "character": "Reindeer",
+      "prompt": "Show one reindeer from the wild herd four times: front view, three-quarter view, side view, back view; then one harnessed sled reindeer in side view. Plain warm off-white paper background, soft even light, clean consistent design."
+    },
+    {
+      "id": "loc-village",
+      "location": "village",
+      "prompt": "Dusk, gentle snowfall, seen from a low hill."
+    },
+    {
+      "id": "loc-home",
+      "location": "home",
+      "prompt": "Evening, lit by the stove and a single lamp."
+    },
+    {
+      "id": "loc-lodge",
+      "location": "lodge",
+      "prompt": "Blue twilight, wind-blown snow, seen from the edge of the forest. It must read as a big old hotel, not a cabin: a long, wide main building with two wings, three stories, dozens of guest-room windows in rows (many dark, broken or boarded), a tall central stone chimney. The small bathhouse sits across the yard."
+    },
+    {
+      "id": "loc-lobby",
+      "location": "lobby",
+      "prompt": "Cold and dark, lit only by grey light from the broken windows; the fireplace unlit."
+    },
+    {
+      "id": "loc-sauna",
+      "location": "sauna",
+      "prompt": "Night. Show the sauna interior on the left, warm and glowing, with its open door on the right revealing the steaming hot-spring pool outside in the snow and starlight."
+    },
+    {
+      "id": "loc-workshop",
+      "location": "workshop",
+      "prompt": "Night, seen from a ridge above the valley as a sled would first see it."
+    },
+    {
+      "id": "lineup",
+      "prompt": "Cast lineup for an animated feature film: Tommy, Lily, Elfric and Santa standing side by side in a row, full body, front view, to show their relative heights (Tommy tall and lanky; Lily much smaller, about his chest height; Elfric about Lily's shoulder height; Santa the tallest and broadest). Plain warm off-white paper background, soft even light. Match the attached model sheets exactly.",
+      "refs": [
+        "sheet:tommy",
+        "sheet:lily",
+        "sheet:elfric",
+        "sheet:santa"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,26 @@
   "subtitle": "Placeholder — the real story is coming soon",
   "author": "",
   "art": {
-    "style": "Warm, painterly children's picture-book illustration. Soft gouache textures, gentle candlelit glow, rich deep reds and evergreen greens with snowy whites. Cozy, magical, timeless. Cinematic wide composition.",
+    "style": "A frame from a classic Japanese hand-drawn animated feature film of the late 1980s to early 2000s: traditional cel animation over hand-painted poster-color (gouache) backgrounds. Backgrounds are richly detailed and painterly: atmospheric depth, soft volumetric light, big soft clouds, lovingly rendered everyday clutter (worn wood, steam from cups, patched fabrics, food), and nature that feels alive (wind-blown snow, swaying spruce). Characters are drawn simply against that detail: clean, slightly soft outlines, flat colors with a single shadow tone, rounded faces, small simple noses, medium-large eyes with one bright highlight, a touch of rosy blush on cheeks, hair drawn as solid shapes with a few strand lines, natural and slightly chunky proportions, expressive mouths and body language. Palette: warm amber lamplight and firelight against deep northern blues, soft greens and snow whites; colors gentle and slightly muted, never glossy or digital. Mood: quiet wonder, gentle melancholy, warmth and kindness. No 3D rendering, no modern digital gloss, no Western cartoon style.",
     "aspectRatio": "16:9",
     "characters": {
-      "Fox": "a small red fox with a white-tipped tail and a knitted green scarf"
+      "Tommy": "a 15-year-old boy, tall and lanky with a slightly hunched, protective posture. Fair skin with wind-reddened cheeks and faint freckles, thick dark eyebrows, serious grey-green eyes, a small scar through his left eyebrow. Shaggy dark auburn-brown hair sticking out from under a charcoal-grey knitted beanie. Wears a faded red-and-black buffalo-check wool jacket over a grey hooded sweatshirt with the hood out over the collar, dark blue jeans, worn brown leather work boots with orange laces, and black work gloves. Carries a battered olive-green canvas backpack.",
+      "Lily": "a 10-year-old girl, small for her age, with a round face, a dusting of freckles across her nose, big bright determined grey-green eyes and a gap-toothed smile. Long light strawberry-blonde hair in two thick braids. Wears an oversized mustard-yellow puffer coat (a hand-me-down: sleeves too long, rolled at the cuffs), a hand-knitted teal hat with a big white pom-pom, matching teal mittens on a string, purple snow pants and red rubber snow boots. Keeps a small red notebook in her coat pocket.",
+      "Mom": "the children's mother, a woman in her late thirties with a kind, gentle face and tired grey-green eyes (the same as her children's) with shadows under them. Pale, thin. Light auburn hair loosely pinned up with strands falling around her face. Wears an oversized cream cable-knit cardigan over a soft blue flannel nightshirt and thick grey wool socks; often wrapped in a red-and-green patchwork quilt.",
+      "Grandma": "the children's grandmother (Mom's mother), a sturdy woman in her late sixties with silver hair in a neat bun, round wire-rimmed glasses, rosy cheeks and a strong, worried face. Wears a plum-colored wool sweater with a faded floral apron; outdoors, a long navy parka.",
+      "Uncle": "the children's uncle (Mom's younger brother), a broad, gentle man in his forties with a thick ginger beard and kind, worried eyes. Wears a green-and-black plaid flannel shirt, a tan insulated canvas work coat and a brown trapper hat with ear flaps.",
+      "Driver": "a long-haul truck driver, a weathered woman in her sixties with a long grey braid, deep laugh lines and sharp, kind eyes. Wears a faded blue trucker cap, a quilted brown vest over a cream thermal shirt and fingerless gloves. Drives a big old red long-haul truck with a flatbed trailer, snow chains on the tires and a string of Christmas lights around the cab window.",
+      "Elfric": "an elf, the caretaker of the lodge, about four feet tall (shoulder height to Lily). Ageless but old-seeming, wiry and quick. Long pointed ears that stick out sideways, a long narrow nose, rosy cheeks, bright black eyes, bushy snow-white eyebrows, clean-shaven, a wide expressive mouth. Wears a moss-green felted wool hood with a short capelet, a patched mustard-brown wool tunic, a leather caretaker's apron with pockets full of brushes, keys and twine, brown wool leggings and soft felt boots with slightly curled toes. Carries a brass lantern. Fussy and flustered but kind.",
+      "Santa": "Santa Claus as a real, weary, gentle grandfather, not a mascot: a big, broad elderly man with a full, soft white beard, ruddy cheeks, a broad nose, deep smile lines and kind, tired blue eyes behind small round spectacles. Wears a deep crimson heavy wool coat, worn and practical, trimmed with cream sheepskin, a wide dark leather belt with a plain brass buckle, dark wool trousers and tall black boots. Outdoors, a soft crimson hood instead of a hat.",
+      "Reindeer": "the wild reindeer of the valley, the herd Santa's reindeer come from: large, shaggy reindeer with pale grey-and-cream winter coats, heavy branching antlers rimmed with frost and warm dark eyes. Those that pull sleds wear simple dark leather harness with small brass bells."
+    },
+    "locations": {
+      "village": "a small, unnamed village at the edge of the far north: scattered wooden houses with steep snow-heavy roofs, a little white church, leaning power poles, warm yellow windows, smoke from chimneys, snowy spruce hills, and a single road leading north into white wilderness.",
+      "home": "the family's small, worn living room: a wood stove glowing in the corner, a sagging green couch with a patchwork quilt, mismatched rugs on wooden floorboards, family photos and children's drawings on the walls, a window looking north over snowy hills, and through a doorway a small kitchen with a round wooden table.",
+      "lodge": "an enormous abandoned hunting lodge alone in a remote snowy valley: three rambling stories of dark weathered logs and timber, steep roofs, a massive stone chimney, a long sagging front porch, several missing or boarded-up windows with snow drifting in, a large old wooden sign with mounted antlers above the entrance (lettering too faded to read). It was built over a natural hot spring: steam drifts up through the snow around it. Across the yard stands a separate log sauna house with its own little stone chimney, beside a steaming rock-edged hot-spring pool, the snow melted in a ring around the warm water. Dark spruce forest and mountains all around.",
+      "lobby": "the great lobby of the abandoned lodge: a huge two-story room with log walls and heavy beams, a massive rough-stone fireplace big enough to stand in, mounted antlers and faded old trophies, dusty leather armchairs and a long sofa, a long wooden check-in desk with a brass bell and, behind it, a wooden key board with most hooks empty. Broken windows let snow drift across the plank floor. A wide staircase rises to a gallery.",
+      "workshop": "Santa's workshop: a huge hidden town filling a whole snowy valley far beyond the last road, bigger and more wondrous than any city. Dozens of tall, crooked, many-storied timber halls and towers each painted a different bright, cheerful color (cherry red, emerald green, cornflower blue, sunflower yellow, rose pink, teal) with white trim and colorful patterned shutters, not plain brown wood, with carved and painted eaves, little balconies, round windows, onion-domed and pointed turrets, and hundreds of glowing windows. At the center, an enormous workshop hall with a great round clock face and visible brass gears and chimneys puffing colored smoke. Steaming hot-spring streams turn waterwheels; rope gondolas and strings of colored lanterns run between the buildings; glass greenhouses glow green; toy-testing yards, wooden bridges and stairways climb the hillsides; long red reindeer stables and a snowy sleigh runway at the edge. Tiny elves at work everywhere. Warm amber and multicolored light under a deep starry sky with green and violet northern lights.",
+      "sauna": "the lodge's Finnish sauna house, the most loved and best-kept building there: inside, smooth honey-colored aspen and spruce wood, tiered wooden benches, a big wood-fired stove piled with dark round stones, a wooden bucket and ladle, birch-twig bath whisks hanging on pegs, a small square window, soft lantern light and drifting steam. A door opens straight onto a steaming, rock-edged natural hot-spring pool surrounded by deep snow and dark spruce, under the stars."
     }
   },
   "music": {
@@ -17,21 +33,31 @@
       "id": "p01",
       "text": "Once upon a time, on the snowiest night of the year, a little fox in a green scarf looked up at the sky and saw a single star shining brighter than all the rest.\n\nThis is a placeholder page. Your story will replace it.",
       "prompt": "A small fox sitting alone on a snowy hill at night, looking up at one very bright star above a pine forest. A tiny village with glowing windows far below.",
-      "characters": ["Fox"]
+      "characters": [
+        "Fox"
+      ]
     },
     {
       "id": "p02",
       "text": "The fox followed the star through the quiet woods, past frosted pines and frozen streams, until the lights of the village began to twinkle through the trees.",
       "prompt": "The fox walking along a frozen stream through a moonlit pine forest, paw prints trailing behind in fresh snow, warm village lights visible through the trees ahead.",
-      "characters": ["Fox"],
-      "refs": ["p01"]
+      "characters": [
+        "Fox"
+      ],
+      "refs": [
+        "p01"
+      ]
     },
     {
       "id": "p03",
       "text": "And there, beneath the great tree in the village square, it found exactly what it had been looking for.\n\nThe end — for now.",
       "prompt": "The fox standing in a cobblestone village square at night beside a huge decorated Christmas tree, villagers' houses with glowing windows, gentle snowfall, golden light.",
-      "characters": ["Fox"],
-      "refs": ["p01"]
+      "characters": [
+        "Fox"
+      ],
+      "refs": [
+        "p01"
+      ]
     }
   ]
 }
