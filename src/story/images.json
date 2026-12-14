@@ -1,1 +1,17 @@
-{}
+{
+  "p01": {
+    "file": "p01.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "4b3ba48f8f01"
+  },
+  "p02": {
+    "file": "p02.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "82acb2d20d1f"
+  },
+  "p03": {
+    "file": "p03.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "5a795b08b153"
+  }
+}

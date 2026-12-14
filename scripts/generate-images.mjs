@@ -23,7 +23,7 @@ const STORY_PATH = path.join(ROOT, 'src/story/story.json')
 const MANIFEST_PATH = path.join(ROOT, 'src/story/images.json')
 const OUT_DIR = path.join(ROOT, 'public/images')
 const API = 'https://generativelanguage.googleapis.com/v1beta'
-const DEFAULT_MODEL = 'gemini-3-pro-image-preview'
+const DEFAULT_MODEL = 'gemini-nano-banana-3'
 
 const args = process.argv.slice(2)
 const flag = (name) => args.includes(`--${name}`)
