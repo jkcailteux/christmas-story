@@ -1,0 +1,37 @@
+{
+  "title": "A Christmas Story",
+  "subtitle": "Placeholder — the real story is coming soon",
+  "author": "",
+  "art": {
+    "style": "Warm, painterly children's picture-book illustration. Soft gouache textures, gentle candlelit glow, rich deep reds and evergreen greens with snowy whites. Cozy, magical, timeless. Cinematic wide composition.",
+    "aspectRatio": "16:9",
+    "characters": {
+      "Fox": "a small red fox with a white-tipped tail and a knitted green scarf"
+    }
+  },
+  "music": {
+    "default": ""
+  },
+  "pages": [
+    {
+      "id": "p01",
+      "text": "Once upon a time, on the snowiest night of the year, a little fox in a green scarf looked up at the sky and saw a single star shining brighter than all the rest.\n\nThis is a placeholder page. Your story will replace it.",
+      "prompt": "A small fox sitting alone on a snowy hill at night, looking up at one very bright star above a pine forest. A tiny village with glowing windows far below.",
+      "characters": ["Fox"]
+    },
+    {
+      "id": "p02",
+      "text": "The fox followed the star through the quiet woods, past frosted pines and frozen streams, until the lights of the village began to twinkle through the trees.",
+      "prompt": "The fox walking along a frozen stream through a moonlit pine forest, paw prints trailing behind in fresh snow, warm village lights visible through the trees ahead.",
+      "characters": ["Fox"],
+      "refs": ["p01"]
+    },
+    {
+      "id": "p03",
+      "text": "And there, beneath the great tree in the village square, it found exactly what it had been looking for.\n\nThe end — for now.",
+      "prompt": "The fox standing in a cobblestone village square at night beside a huge decorated Christmas tree, villagers' houses with glowing windows, gentle snowfall, golden light.",
+      "characters": ["Fox"],
+      "refs": ["p01"]
+    }
+  ]
+}
