@@ -1,6 +1,6 @@
 {
-  "title": "A Christmas Story",
-  "subtitle": "Placeholder — the real story is coming soon",
+  "title": "The Lodge at the Top of the World",
+  "subtitle": "",
   "author": "",
   "art": {
     "style": "A frame from a classic Japanese hand-drawn animated feature film of the late 1980s to early 2000s: traditional cel animation over hand-painted poster-color (gouache) backgrounds. Backgrounds are richly detailed and painterly: atmospheric depth, soft volumetric light, big soft clouds, lovingly rendered everyday clutter (worn wood, steam from cups, patched fabrics, food), and nature that feels alive (wind-blown snow, swaying spruce). Characters are drawn simply against that detail: clean, slightly soft outlines, flat colors with a single shadow tone, rounded faces, small simple noses, medium-large eyes with one bright highlight, a touch of rosy blush on cheeks, hair drawn as solid shapes with a few strand lines, natural and slightly chunky proportions, expressive mouths and body language. Palette: warm amber lamplight and firelight against deep northern blues, soft greens and snow whites; colors gentle and slightly muted, never glossy or digital. Mood: quiet wonder, gentle melancholy, warmth and kindness. No 3D rendering, no modern digital gloss, no Western cartoon style.",
@@ -31,33 +31,222 @@
   "pages": [
     {
       "id": "p01",
-      "text": "Once upon a time, on the snowiest night of the year, a little fox in a green scarf looked up at the sky and saw a single star shining brighter than all the rest.\n\nThis is a placeholder page. Your story will replace it.",
-      "prompt": "A small fox sitting alone on a snowy hill at night, looking up at one very bright star above a pine forest. A tiny village with glowing windows far below.",
+      "location": "home",
       "characters": [
-        "Fox"
-      ]
+        "Mom",
+        "Lily",
+        "Tommy"
+      ],
+      "text": "At the edge of the far north, where the road runs out and the snow begins, there is a small village that isn’t on any map.\n\nIn one of its houses the stove ticked and the windows glowed, but it was quieter than it used to be. Mom was asleep on the green couch again, under the patchwork quilt, though it was only four in the afternoon.\n\nLily tucked the quilt around Mom’s feet, the way Mom used to tuck hers.\n\nFrom the doorway, Tommy watched them both, and didn’t say anything at all.",
+      "prompt": "Late afternoon in the family's small living room, blue winter light through the window, the wood stove glowing orange. Mom lies asleep on the sagging green couch under the red-and-green patchwork quilt, pale and peaceful. Lily kneels beside the couch, gently tucking the quilt around Mom's feet. In the doorway in the background, Tommy leans against the frame, watching them, his face serious. Quiet, tender, slightly melancholy. Lily is indoors without her coat or hat: a cozy purple knitted sweater, her strawberry-blonde braids, grey wool socks. Tommy is indoors without his beanie or backpack, in his red-and-black check jacket over the grey hoodie."
     },
     {
       "id": "p02",
-      "text": "The fox followed the star through the quiet woods, past frosted pines and frozen streams, until the lights of the village began to twinkle through the trees.",
-      "prompt": "The fox walking along a frozen stream through a moonlit pine forest, paw prints trailing behind in fresh snow, warm village lights visible through the trees ahead.",
+      "location": "home",
       "characters": [
-        "Fox"
+        "Grandma",
+        "Uncle",
+        "Tommy"
       ],
-      "refs": [
-        "p01"
-      ]
+      "text": "Grandma and Uncle arrived three days before Christmas, stamping snow off their boots, carrying soup and suitcases and a careful sort of cheerfulness.\n\nThat night Tommy couldn’t sleep. Sitting in the dark hallway, he heard them in the kitchen, talking low.\n\n“There’s nothing for presents this year,” Grandma whispered. “Not a thing.”\n\n“And she’s no better,” said Uncle. “She’s so tired all the time.”\n\nTommy sat very still on the cold floor until the kitchen light went out.",
+      "prompt": "Night. Seen from a dark hallway: Tommy sits on the floor in the shadows in the foreground, knees pulled up, listening. Through the doorway, the small warm kitchen under a single hanging lamp: Grandma and Uncle sit at the round wooden table with mugs of tea, leaning close and talking quietly with worried faces. Steam from a soup pot on the stove. Strong contrast between the warm lit kitchen and the cold blue hallway. Tommy is indoors without his beanie or backpack, in his red-and-black check jacket over the grey hoodie. Grandma wears her plum sweater and floral apron; Uncle wears his green plaid flannel shirt, no coat or hat."
     },
     {
       "id": "p03",
-      "text": "And there, beneath the great tree in the village square, it found exactly what it had been looking for.\n\nThe end — for now.",
-      "prompt": "The fox standing in a cobblestone village square at night beside a huge decorated Christmas tree, villagers' houses with glowing windows, gentle snowfall, golden light.",
       "characters": [
-        "Fox"
+        "Lily",
+        "Tommy"
       ],
-      "refs": [
-        "p01"
-      ]
+      "text": "Lily had heard too. In the morning she was waiting for him with her red notebook open on her knees.\n\n“We’re going north,” she said. “To Santa.”\n\n“Lil—”\n\n“Not for presents. For Mom. He can help her. I know he can.”\n\n“Santa isn’t real,” Tommy said, more gently than he meant to.\n\nLily closed the notebook. “Then I’ll go by myself.”\n\nTommy looked at her, ten years old, chin up, braids crooked, and knew she meant every word. He let out a long breath.\n\n“Santa isn’t real,” he said. “But I’m coming anyway.”",
+      "prompt": "Early morning in Lily's small bedroom: frost flowers on the window, pale gold sunrise light, a quilt and children's drawings, a shelf of worn toys. Lily sits cross-legged on her bed holding her small red notebook open, chin up, fiercely determined. Tommy stands in the doorway with his arms crossed, torn between doubt and tenderness. Lily is small, about Tommy's chest height. Lily is indoors without her coat or hat: a cozy purple knitted sweater, her strawberry-blonde braids, grey wool socks. Tommy is indoors without his beanie or backpack, in his red-and-black check jacket over the grey hoodie."
+    },
+    {
+      "id": "p04",
+      "location": "village",
+      "characters": [
+        "Tommy",
+        "Lily"
+      ],
+      "text": "They left before dawn, while the house was still asleep.\n\nTommy wrote the note at the kitchen table, by the light of the open fridge:\n\nWe went to get help. We’ll be back by Christmas. Don’t worry. Love, T & L\n\nLily drew a small star at the bottom.\n\nThen they rolled the old snowmobile out of the shed and pushed it all the way down the lane, so the engine wouldn’t wake anyone, and slipped away into the dark.",
+      "prompt": "Deep blue pre-dawn, stars still out, gentle snow. A snowy village lane at the edge of town. Tommy and Lily, bundled in their full winter outfits, push an old, battered red snowmobile down the lane away from their small wooden house, where one window glows warm behind them. Their breath puffs white. Footprints and track marks behind them. Seen from a slight distance, the two small figures against the sleeping village and the dark hills to the north. Secretive, brave, quiet."
+    },
+    {
+      "id": "p05",
+      "characters": [
+        "Driver",
+        "Lily",
+        "Tommy"
+      ],
+      "text": "At the gas station on the highway, a big red truck with Christmas lights around the cab was filling up for the long run north.\n\nThe driver looked at the two of them, and the snowmobile, for a long moment.\n\n“We’re visiting our grandpa,” Tommy said. “He lives up past the end of the road.”\n\n“Does he.” She didn’t sound like she believed it. But she helped them strap the snowmobile onto her flatbed, and drove them north for hours through the white.\n\nWhere the road finally stopped, she let them out, and pressed her thermos of cocoa into Lily’s mittens.\n\n“Nothing past here but snow, kids,” she said. “You be sure your grandpa’s expecting you.”",
+      "prompt": "Grey midday at the very end of a snowy two-lane road, where it simply stops at a snowbank and endless white wilderness and distant mountains begin. The big old red long-haul truck with a flatbed and a string of Christmas lights around the cab window idles at the road's end, exhaust puffing. The driver leans down from the open cab door, handing a steel thermos to Lily, her eyes kind but doubtful. Tommy is unstrapping the old red snowmobile from the flatbed. Huge sense of emptiness beyond. Lily and Tommy in their full winter outfits."
+    },
+    {
+      "id": "p06",
+      "characters": [
+        "Tommy",
+        "Lily"
+      ],
+      "text": "North of the road there was no road at all. Just the snowmobile’s single headlight, Lily’s arms locked around Tommy’s waist, and white, white, white in every direction.\n\nBy afternoon the sky had turned the color of a bruise. Then the wind came, and the snow came with it, sideways and hard.\n\nThe engine coughed. It coughed again. And then, in the middle of nowhere, it stopped.\n\nIn the sudden silence they could hear the storm breathing all around them.",
+      "prompt": "A raging blizzard over a vast, empty white plain in fading afternoon light, the sky a heavy bruised purple-grey. Very small in the frame, the old red snowmobile has stalled half-buried in snow, its headlight dim. Tommy crouches beside it, yanking the starter cord. Lily huddles on the seat behind him, hood up, the bright yellow of her coat the only warm color in the storm. Wind-driven snow streaks sideways across the whole image. Lonely, frightening, enormous."
+    },
+    {
+      "id": "p07",
+      "location": "home",
+      "characters": [
+        "Mom",
+        "Grandma",
+        "Uncle"
+      ],
+      "text": "Back home, Mom woke early and found the house too quiet.\n\nShe found the note on the kitchen table. She read it three times, and her hands would not stop shaking.\n\nUncle was already pulling on his boots. Grandma was on the phone to everyone she knew. But outside, the storm had come down like a wall, and nobody could go anywhere at all.\n\nMom stood at the window with the quilt around her shoulders and stared north into the white, for a long, long time.",
+      "prompt": "Morning, the family's living room. A raging white blizzard fills the window. Mom stands at the window in her cream cardigan with the patchwork quilt around her shoulders, clutching a small folded paper note against her chest, staring out into the storm, her face pale with fear. Behind her, Grandma talks urgently into an old corded wall telephone, and Uncle sits on the arm of the couch pulling on his boots, his tan work coat and trapper hat beside him. Cold grey light, the stove barely glowing. Anxious, heartbreaking."
+    },
+    {
+      "id": "p08",
+      "location": "lodge",
+      "characters": [
+        "Tommy",
+        "Lily"
+      ],
+      "text": "They walked, because there was nothing else to do. Tommy went first, breaking the trail. Lily stepped in his footprints.\n\nJust when Tommy was beginning to be truly afraid, something rose out of the storm ahead of them: a huge dark shape, bigger than a church, with rows and rows of black windows.\n\nA building. Out here, where there was nothing.\n\nSteam drifted around it, as if the snow itself were breathing. Above its sagging porch hung a great wooden sign and a pair of antlers, its letters long since worn away by the wind.",
+      "prompt": "Blue dusk in a howling snowstorm. In the foreground, from behind, Tommy trudges through deep snow breaking a trail, Lily following in his footprints holding his backpack strap, both tiny against the scene. Ahead, looming out of the blowing snow, the enormous abandoned three-story log hunting lodge with rows of dark windows, its long sagging porch and antler sign, steam drifting up around it from the hot spring. Awe and relief and a little dread."
+    },
+    {
+      "id": "p09",
+      "location": "lobby",
+      "characters": [
+        "Tommy",
+        "Lily"
+      ],
+      "text": "The front door wasn’t locked. Inside, it was almost as cold as outside: a great dim hall with snow drifted under the broken windows, dusty armchairs, and antlers on every wall. Behind a long wooden desk hung a board of hooks for room keys. Almost all of them were empty.\n\nAnd there was a fireplace. A fireplace so big Lily could have stood up inside it.\n\nBeside the hearth, someone had left a neat stack of dry firewood. Tommy didn’t stop to wonder who. His fingers were so cold it took eleven matches.\n\nOn the twelfth, the fire caught. It crackled, and climbed, and roared, and for the first time in hours, they were warm.",
+      "prompt": "Inside the great lobby of the abandoned lodge at night. The massive stone fireplace now holds a big roaring fire, flooding the room with warm orange light and long shadows, while the edges of the room stay cold and blue with snow drifted under broken windows. Tommy kneels at the hearth feeding a log to the flames, his face lit gold. Lily stands beside him holding her mittened hands out to the heat, eyes wide with relief. A neat stack of firewood beside the hearth. The check-in desk and key board in the background."
+    },
+    {
+      "id": "p10",
+      "location": "lobby",
+      "characters": [
+        "Tommy",
+        "Lily"
+      ],
+      "text": "The kitchen was down a long dark hallway. Most of the cupboards were bare, but in the very last one, Lily found treasure: a stack of little flat tins.\n\n“Sardines,” Tommy read. “Probably older than you.”\n\nThey ate them anyway, with their fingers, sitting on the hearth with their boots steaming. Lily made a face at the first one, and then ate six.\n\nShe laughed, a real laugh, the first in weeks. Tommy laughed too.\n\nThen Lily said, “Mom would hate this,” and they both went quiet, and watched the fire for a while.",
+      "prompt": "Close, cozy scene on the wide stone hearth of the lodge's great fireplace, the fire blazing. Tommy and Lily sit side by side eating sardines with their fingers out of small opened flat tins, more tins stacked beside them, the thermos too. Their boots sit drying by the fire with wisps of steam rising from them, wet mittens hung on the fire screen. Lily is mid-laugh, Tommy grinning. Warm golden firelight, the dark lobby behind them. Their coats are open, hats off. Simple, happy, lovingly detailed food and clutter."
+    },
+    {
+      "id": "p11",
+      "location": "lobby",
+      "characters": [
+        "Lily",
+        "Tommy"
+      ],
+      "text": "Later, by flashlight, they explored. The hallways were lined with old photographs of hunting parties: men in heavy coats with rifles on their shoulders, and nothing at all to show for it.\n\nNotes were pinned to the walls, scrawled by angry guests.\n\nRifle jammed AGAIN. Third time this week.\nCompass spinning like a top. Took us six hours to find the lodge.\nTracked a herd all morning. The tracks just STOPPED.\n\n“Bad luck,” said Tommy. “And bad hunters.”\n\nBut Lily had found the guest register on the front desk. She turned its pages slowly. Every year, for years and years, the same name, always checking in on the same day: December the twenty-sixth.\n\nNicholas Myra.\n\nLily went very still.\n\n“Coincidence,” said Tommy.",
+      "prompt": "Night, lit by a flashlight beam and distant firelight. At the long wooden check-in desk with its brass bell, Lily stands on tiptoe over a huge open leather-bound guest register, running a mittened finger down a page of old handwriting (illegible, no readable words), her face stunned. Behind her, Tommy points his flashlight at a wall covered in old framed photographs of hunting parties and yellowed papers pinned with tacks, unimpressed. The empty key board on the wall behind the desk. Mysterious, quiet discovery."
+    },
+    {
+      "id": "p12",
+      "location": "sauna",
+      "characters": [
+        "Tommy",
+        "Lily"
+      ],
+      "text": "In the morning the storm had eased, and through the back windows they saw it: a small log cabin across the yard, with steam rising all around it.\n\nBeside the cabin lay a pool of water edged with stones, steaming in the snow. The snow had melted in a perfect ring around it.\n\n“A hot spring,” Tommy breathed.\n\nThe cabin was a sauna, a real one, with smooth wooden benches and a big stove piled with stones. Birch whisks hung on pegs. Everything was spotless.\n\nAnd the path from the lodge to its door had been shoveled. Recently. Fresh firewood was stacked by the step.\n\nTommy laid his hand on the stove. The stones were still faintly warm.\n\n“Someone’s been here,” he said quietly.",
+      "prompt": "Soft grey morning after the storm. A wide view from the doorway looking into a beautiful, lovingly crafted traditional Finnish sauna, the finest you could imagine: the whole back wall is three tall tiers of smooth honey-gold wooden benches rising toward the ceiling, with carved wooden headrests and backrests, warm tongue-and-groove wood paneling on every wall and the ceiling, a soft glow from a small high window, a big black iron stove heaped with rounded dark stones in the corner (cold, unlit, no fire), a polished wooden bucket and long-handled ladle on the lowest bench, bundles of leafy birch whisks hanging on pegs, folded linen towels, everything spotless, gleaming and cared for. Tommy stands beside the stove with his gloved hand laid on the stones, frowning, alert. Lily stands in the foreground with her back half-turned to us, looking up at the benches in wonder. Wisps of steam drift in from the hot spring outside. Uneasy, mysterious, beautiful."
+    },
+    {
+      "id": "p13",
+      "characters": [
+        "Lily",
+        "Tommy",
+        "Reindeer"
+      ],
+      "text": "Upstairs, every room they tried was the same: stripped beds, broken glass, snow on the floorboards.\n\nEvery room except one.\n\nRoom 7 was clean. The bed was made with thick wool blankets. There wasn’t a speck of dust. On the windowsill stood a little wooden reindeer, carved so finely you could see every hair of its winter coat.\n\nLily went to the window. Down in the valley, through the falling snow, a herd of reindeer moved slowly between the trees, dozens of them, pale as ghosts.\n\n“Those are his,” Lily whispered.\n\nThis time, Tommy didn’t say anything at all.",
+      "prompt": "A small old-fashioned guest room that is perfectly kept, in total contrast to the rest of the ruined lodge: smooth clean walls with no cracks, polished wooden floorboards with no snow or dust, a made bed with thick wool blankets and a patchwork bedspread, a braided rug, a washstand with a white pitcher, a little iron stove, everything clean, warm and cared for. Lily stands at the frosted window holding a small, finely carved wooden reindeer in both hands, gazing out. Through the window, far down in a snowy valley, a large herd of pale reindeer moves between dark spruce trees in falling snow. Tommy stands in the open doorway behind her, silent and shaken; behind him the dark wrecked hallway. Soft blue-grey daylight. Lily and Tommy wear their coats."
+    },
+    {
+      "id": "p14",
+      "location": "lobby",
+      "characters": [
+        "Elfric",
+        "Tommy",
+        "Lily"
+      ],
+      "text": "That night they slept by the fire, under every blanket they could find.\n\nTommy woke to a sound. Footsteps on the porch. Through the window, a lantern was bobbing across the yard.\n\nHe grabbed the fire poker and stood in front of Lily.\n\nThe door banged open. In came a gust of snow, and a pile of fresh white towels with legs.\n\nThe towels lowered. Behind them stood someone no taller than Lily’s shoulder, in a moss-green hood, with a long nose and two enormous pointed ears.\n\nHe looked at the fire. He looked at the children. He dropped every towel.\n\n“By the holly,” he gasped. “Who lit my fire?”\n\nTommy stared. He opened his mouth to explain it away, and found that he couldn’t.",
+      "prompt": "Night in the lodge lobby, the fire burning low and orange. The front door has just banged open, snow gusting in around the doorway. In it stands Elfric the elf, frozen in shock, his brass lantern raised, a pile of fresh white towels tumbling from his arms to the floor, his big ears sticking out. Facing him across the room, Tommy stands protectively in front of Lily with an iron fire poker raised, blankets fallen at his feet. Lily peeks around Tommy's arm, wide-eyed and amazed. Funny, startling, magical moment. Elfric is about Lily's shoulder height."
+    },
+    {
+      "id": "p15",
+      "characters": [
+        "Elfric",
+        "Tommy",
+        "Lily",
+        "Reindeer"
+      ],
+      "text": "His name was Elfric, and he was the caretaker. He had kept this lodge, he said, for longer than either of them would believe.\n\n“Nobody lights my fire,” he fussed. “That fire is for him. For after Christmas. He comes for the sauna, you see, and the hot spring. It’s the warmest place he knows.”\n\nThen Lily told him why they had come. About Mom. About all of it.\n\nElfric listened. His ears drooped lower and lower. When she had finished, he blew his long nose and was quiet for a while.\n\n“Strictly against the rules,” he said at last. “Strictly.” He picked up his lantern. “Get your coats.”\n\nOutside waited a sled, and harnessed to it, four reindeer from the valley, their bells chiming softly. They raced through the storm and out the other side, and ahead of them, a glow began to rise over the snow.",
+      "prompt": "Night. A wooden sled races across deep snow behind four harnessed reindeer with small brass bells, snow spraying from their hooves, the trailing edge of the storm behind them and stars breaking through ahead. Elfric sits at the front holding the reins, his brass lantern hung on a pole above the sled, hood flapping. Tommy and Lily sit behind him wrapped in a thick wool blanket, Lily leaning forward with delight, Tommy gripping the side. Ahead over a ridge, a warm golden glow rises into the sky. Speed, wind, wonder."
+    },
+    {
+      "id": "p16",
+      "location": "workshop",
+      "characters": [
+        "Tommy",
+        "Lily",
+        "Elfric"
+      ],
+      "text": "It wasn’t a workshop. It was a whole town.\n\nIt filled the valley from one side to the other: towers and halls painted red and green and blue and gold, a great clock with turning gears, waterwheels splashing in steaming streams, and lanterns strung between the rooftops like a second sky full of stars. Hundreds of windows glowed. Smoke rose from a hundred chimneys. Everywhere elves were hurrying, carrying, hammering, laughing.\n\nIt was the night before the busiest night of the year.\n\nLily’s mouth fell open.\n\nSo did Tommy’s.",
+      "prompt": "Night. From the top of a snowy ridge, seen from behind and slightly above, Tommy, Lily and Elfric stand beside the reindeer sled looking down at Santa's workshop town spread across the whole valley below: colorful painted halls and towers, the great clock hall with brass gears, waterwheels on steaming streams, rope gondolas and strings of colored lanterns, glowing greenhouses, tiny elves everywhere, northern lights overhead. The three small figures in the foreground give enormous scale. Breathtaking wonder."
+    },
+    {
+      "id": "p17",
+      "characters": [
+        "Santa",
+        "Lily",
+        "Tommy",
+        "Elfric",
+        "Reindeer"
+      ],
+      "text": "He was in the stables, checking a reindeer’s hoof, and he looked up when they came in.\n\nHe was bigger than Lily had imagined, and more tired, and his eyes were kinder than any eyes she had ever seen.\n\nLily walked right up to him. Her voice only shook a little.\n\n“I don’t want a present,” she said. “I want you to make my mom better.”\n\nSanta knelt down in the straw, so his eyes were level with hers. For a long moment, he didn’t speak.\n\n“I can’t make your mother well, Lily,” he said gently. “That isn’t a gift I’m given to give. I’m sorry. I would never lie to you about that.”\n\nLily’s eyes filled.\n\n“But I can bring you home,” he said. “Your mother is very frightened tonight. And I can give your family a Christmas. That much, I promise.”",
+      "prompt": "Inside a long, warm reindeer stable at Santa's workshop: wooden stalls with reindeer watching over the doors, golden straw, hanging lanterns, harness and bells on pegs. Santa, bareheaded with his white hair and small round spectacles, kneels in the straw so his eyes are level with Lily's, holding her small mittened hands in his big gloved ones, his face full of gentle sorrow and kindness. Lily stands before him with tears in her eyes. A few steps behind, Tommy watches, and Elfric stands beside him wringing his hood. Tender, quiet, emotional."
+    },
+    {
+      "id": "p18",
+      "characters": [
+        "Santa",
+        "Tommy",
+        "Lily"
+      ],
+      "text": "Later, while Lily slept curled in a nest of blankets beside the stove, Santa sat down next to Tommy.\n\n“You don’t believe in me,” he said. It wasn’t a question.\n\nTommy looked at his boots. “I didn’t.”\n\n“You came anyway. All that way, for your sister.” Santa smiled. “And you lit the fire at the lodge. Do you know how long it’s been since anyone did that?”\n\nTommy shook his head.\n\n“You found my favorite place in the whole world.” He rested one big hand on Tommy’s shoulder. “Thank you for taking care of her. Now let somebody take care of you for a while.”\n\nAnd Tommy, who hadn’t cried once since Mom got sick, put his face in his hands.",
+      "prompt": "A small, cozy room in Santa's workshop at night: a round iron stove glowing, shelves of half-finished wooden toys, tools, a frosted round window showing colored lanterns outside. Lily sleeps curled in a nest of quilts beside the stove. On a wooden bench, Santa sits beside Tommy with one big hand resting on Tommy's shoulder; Tommy is bent forward with his face in his hands, crying, his beanie in his lap. Santa looks at him with deep tenderness. Warm amber light, very quiet and intimate."
+    },
+    {
+      "id": "p19",
+      "location": "home",
+      "characters": [
+        "Mom",
+        "Santa"
+      ],
+      "text": "On Christmas Eve, they flew home.\n\nThe sleigh rose over the valley, over the mountains, over the dark forest. Far below they saw the lodge, small as a toy, steam curling from its hot spring. Then the village lights, twinkling at the edge of the world.\n\nAt home, Mom had finally fallen asleep in the chair by the window, still facing north, worn out from worrying.\n\nA big, gentle, gloved hand laid the patchwork quilt over her shoulders.\n\nHer face, which had been tight with fear for two whole days, softened. She breathed out. And she slept, really slept, for the first time in a long time.",
+      "prompt": "Christmas Eve night in the family's dim living room, lit by the faint glow of the stove and moonlight on snow. Mom sleeps sitting in an armchair by the window, head resting to one side, exhausted. Santa, seen mostly from behind and in shadow, bareheaded with his white hair, gently lays the red-and-green patchwork quilt over her shoulders with his big gloved hands. Her face is softening into peace. Through the window, out in the snowy yard, the silhouette of a sleigh and reindeer waits under the stars. Hushed, holy, gentle."
+    },
+    {
+      "id": "p20",
+      "location": "home",
+      "characters": [
+        "Mom",
+        "Lily",
+        "Tommy",
+        "Grandma",
+        "Uncle"
+      ],
+      "text": "In the morning, Mom woke up because someone was hugging her.\n\nTwo someones.\n\nShe held them so tight they could hardly breathe. She cried, and laughed, and cried again, and said, “Don’t you ever, ever do that again,” and didn’t let go for a very long time. Grandma cried too. Uncle pretended he wasn’t.\n\nBy the window stood a Christmas tree that hadn’t been there the night before, and under it were more presents than any of them could count.\n\nThe note was gone from the kitchen table.\n\nAnd on the windowsill, where the morning sun came in, stood a little wooden reindeer, carved so finely you could see every hair of its winter coat.",
+      "prompt": "Bright Christmas morning in the family's living room, golden sunlight on snow outside the window. A decorated Christmas tree with warm lights stands by the window, heaps of wrapped presents underneath. Mom, in her armchair with the patchwork quilt, holds Lily and Tommy tightly in a hug, crying and laughing with joy. Grandma stands nearby wiping her eyes behind her glasses; Uncle beside her pretends not to cry, grinning into his beard. On the sunlit windowsill, a small carved wooden reindeer. Overflowing warmth and relief. Lily is indoors without her coat or hat: a cozy purple knitted sweater, her strawberry-blonde braids, grey wool socks. Tommy is indoors without his beanie or backpack, in his red-and-black check jacket over the grey hoodie."
+    },
+    {
+      "id": "p21",
+      "location": "sauna",
+      "characters": [
+        "Santa",
+        "Reindeer"
+      ],
+      "text": "Nobody could say what the new year would bring. But that Christmas was the best any of them could remember, and Mom said, more than once, that it was the gift she had needed most.\n\nAnd far away in the north, on the day after Christmas, in a lonely valley where no hunter ever caught a thing, a quiet guest signed the register at an abandoned lodge.\n\nThen he walked out across the snow, past the watching reindeer, to the little cabin by the hot spring.\n\nAnd a thin curl of smoke rose from the sauna chimney.",
+      "prompt": "A calm, clear winter afternoon in the snowy valley at the abandoned lodge, soft pink and gold light on the mountains. Santa, seen from behind, bareheaded, in his crimson coat with a towel over one shoulder, walks slowly along the shoveled path toward the little log sauna cabin beside the steaming rock-edged hot-spring pool. A thin curl of smoke rises from the sauna's stone chimney. At the edge of the spruce trees, a few pale reindeer from the herd watch him go. Peaceful, content, a quiet happy ending."
     }
   ]
 }

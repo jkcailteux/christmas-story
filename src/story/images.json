@@ -2,16 +2,106 @@
   "p01": {
     "file": "p01.jpg",
     "model": "gemini-nano-banana-3",
-    "hash": "4b3ba48f8f01"
+    "hash": "2273a254f70e"
   },
   "p02": {
     "file": "p02.jpg",
     "model": "gemini-nano-banana-3",
-    "hash": "82acb2d20d1f"
+    "hash": "36866f450ecd"
   },
   "p03": {
     "file": "p03.jpg",
     "model": "gemini-nano-banana-3",
-    "hash": "5a795b08b153"
+    "hash": "4e67db3a3c5f"
+  },
+  "p04": {
+    "file": "p04.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "39480f128e43"
+  },
+  "p05": {
+    "file": "p05.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "27cc96d0782b"
+  },
+  "p06": {
+    "file": "p06.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "4f00583040c9"
+  },
+  "p07": {
+    "file": "p07.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "b3cc5c9ec56c"
+  },
+  "p08": {
+    "file": "p08.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "c004747a44f3"
+  },
+  "p09": {
+    "file": "p09.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "1a8fb5349577"
+  },
+  "p10": {
+    "file": "p10.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "355023408bde"
+  },
+  "p11": {
+    "file": "p11.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "3fa43a80f7dc"
+  },
+  "p12": {
+    "file": "p12.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "7efc48a78da3"
+  },
+  "p13": {
+    "file": "p13.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "9460b3b59ccb"
+  },
+  "p14": {
+    "file": "p14.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "e7e7db06db85"
+  },
+  "p15": {
+    "file": "p15.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "6b5cacf1980c"
+  },
+  "p16": {
+    "file": "p16.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "0420e186afa0"
+  },
+  "p17": {
+    "file": "p17.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "2de573ad8b24"
+  },
+  "p18": {
+    "file": "p18.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "b66af3856a7e"
+  },
+  "p19": {
+    "file": "p19.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "3272bcb2b581"
+  },
+  "p20": {
+    "file": "p20.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "39700bf30113"
+  },
+  "p21": {
+    "file": "p21.jpg",
+    "model": "gemini-nano-banana-3",
+    "hash": "9e7c9212e4c2"
   }
 }

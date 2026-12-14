@@ -9,6 +9,8 @@ export interface StoryPage {
   prompt: string
   /** Names from art.characters that appear in this scene. */
   characters?: string[]
+  /** Key of art.locations */
+  location?: string
   /** Page ids (or repo-relative image paths) passed as reference images. */
   refs?: string[]
   /** Music file (relative to public/) for this page; falls back to music.default. */
